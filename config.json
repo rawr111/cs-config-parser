@@ -1,0 +1,17 @@
+{
+  "server": {
+    "port": "8080"
+  },
+  "parser": {
+    "url": "https://cs-config.ru"
+  },
+  "strapi": {
+    "host": "localhost",
+    "port": 1337,
+    "token": "ccb4668cc2b62557a7365abfe315984f9ae7ea206cd23aa39d9082538798a2f0af0ce967b5c94b9fd5ea1c5a0649169bf2799dd8ec247581b9053b67c640123cd79386ddd4105ea4cd87e58ea597b87e3281ec688d87c291daf48c881122f66f657029adb585c353084ceb3e1feac3c5e172b69c7f7d07d8c170ee0857f490fc"
+  },
+  "logging": {
+    "level": "debug",
+    "format": "json"
+  }
+}
